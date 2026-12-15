@@ -1,0 +1,25 @@
+{
+  "name": "playwrighttsproject1_demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/autocannon": "^7.12.7",
+    "@types/node": "^25.9.12",
+    "@types/xlsx": "^0.0.35"
+  },
+  "dependencies": {
+    "autocannon": "^2.0.1",
+    "csv-parse": "^7.0.3",
+    "otpauth": "^9.5.2",
+    "xlsx": "^0.18.5"
+  },
+  "allowScripts": {
+    "playwright@1.62.1": true
+  }
+}
